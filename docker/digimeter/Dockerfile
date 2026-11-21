@@ -1,4 +1,4 @@
-FROM python:3.14-slim@sha256:930e1abba7c4e8f96ed93e8012c35d174d7732752731bbd5e8e757d7ec6f3966 AS build
+FROM python:3.14-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f AS build
 
 # Prevents Python from writing pyc files
 ENV PYTHONDONTWRITEBYTECODE=1
@@ -20,7 +20,7 @@ COPY . .
 
 RUN python install.py
 
-FROM python:3.14-slim@sha256:930e1abba7c4e8f96ed93e8012c35d174d7732752731bbd5e8e757d7ec6f3966 AS base
+FROM python:3.14-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f AS base
 
 # Prevents Python from writing pyc files
 ENV PYTHONDONTWRITEBYTECODE=1

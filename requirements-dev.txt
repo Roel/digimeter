@@ -8,11 +8,11 @@ certifi==2026.11.20
     # via requests
 charset-normalizer==3.5.3
     # via requests
-idna==3.20
+idna==3.22
     # via requests
 patch-ng==1.19.1
     # via -r requirements-dev.in
 requests==2.34.2
     # via -r requirements-dev.in
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
